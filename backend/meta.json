@@ -1,0 +1,98 @@
+{
+  "diets": [
+    {
+      "key": "keto",
+      "name": "Keto"
+    },
+    {
+      "key": "mediterranean",
+      "name": "Mediterranean"
+    },
+    {
+      "key": "vegan",
+      "name": "Vegan"
+    },
+    {
+      "key": "paleo",
+      "name": "Paleo"
+    },
+    {
+      "key": "intermittent_fasting",
+      "name": "Intermittent Fasting"
+    },
+    {
+      "key": "low_carb",
+      "name": "Low Carb"
+    },
+    {
+      "key": "low_fat",
+      "name": "Low Fat"
+    },
+    {
+      "key": "balanced",
+      "name": "Balanced"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "name": "Squats",
+      "type": "strength",
+      "instructions": "3 sets x 6-12 reps"
+    },
+    {
+      "id": "e2",
+      "name": "Deadlift",
+      "type": "strength",
+      "instructions": "3 sets x 5-8 reps"
+    },
+    {
+      "id": "e3",
+      "name": "Bench Press",
+      "type": "strength",
+      "instructions": "3 sets x 6-10 reps"
+    },
+    {
+      "id": "e4",
+      "name": "Pull-ups",
+      "type": "strength",
+      "instructions": "3 sets x 6-12 reps"
+    },
+    {
+      "id": "e5",
+      "name": "HIIT Sprints",
+      "type": "hiit",
+      "instructions": "10 x 20s sprint / 40s rest"
+    },
+    {
+      "id": "e6",
+      "name": "Cycling",
+      "type": "cardio",
+      "instructions": "30-60 min steady"
+    },
+    {
+      "id": "e7",
+      "name": "Plank",
+      "type": "mobility",
+      "instructions": "3 x 45-90s"
+    },
+    {
+      "id": "e8",
+      "name": "Lunges",
+      "type": "hypertrophy",
+      "instructions": "3 x 8-12 each leg"
+    },
+    {
+      "id": "e9",
+      "name": "Overhead Press",
+      "type": "strength",
+      "instructions": "3 x 6-10"
+    },
+    {
+      "id": "e10",
+      "name": "Yoga Flow",
+      "type": "mobility",
+      "instructions": "20-30 min flow"
+    }
+  ]
+}
